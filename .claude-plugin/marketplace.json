@@ -152,6 +152,20 @@
       "skills": [
         "./"
       ]
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/web-design-guidelines",
+        "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+      },
+      "description": "UI reviews against Vercel's Web Interface Guidelines.",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "skills": [
+        "./"
+      ]
     }
   ]
 }
