@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+for module in "$(dirname "$(readlink -f "$0")")"/../lib/tickets/*.sh; do
+  source "$module"
+done
+
+TICKETS_REPO=$(git rev-parse --show-toplevel)
+repo_id=$(git rev-parse --path-format=absolute --git-common-dir)
+store=$(find_store "${repo_id%/.git}")
+cd "$store"
+
+export TICKETS_REPO
+export PAINT=1
+export TICKETS_SAVED=${XDG_STATE_HOME:-$HOME/.local/state}/tickets
+
+main() {
+  local tab=${1:-todo}
+  case $tab in
+    todo | done) ;;
+    check) check; return ;;
+    path) pwd; return ;;
+    open) open_in_code "${2:-}"; return ;;
+    next-epic) next_id EP; return ;;
+    next-ticket) next_id TK; return ;;
+    *) echo "Usage: tickets [todo|done|check|path|open [id]|next-epic|next-ticket]" >&2; exit 2 ;;
+  esac
+  [[ -z ${NO_COLOR:-} ]] || PAINT=0
+
+  if [[ -t 0 && -t 2 ]]; then
+    if has_fzf; then
+      menu "$tab"
+      return
+    fi
+    echo "Install fzf 0.63 or later for the interactive menu: https://github.com/junegunn/fzf#installation" >&2
+  fi
+
+  [[ -t 1 ]] || PAINT=0
+  rows "$tab" | cut -f3,4 | tr -d '\t'
+}
+
+main "$@"

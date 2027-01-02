@@ -1,0 +1,11 @@
+{
+  "name": "dev",
+  "description": "Skills for planning, building and reviewing writing, plus notifications, sudo dialog, status line and output style.",
+  "author": {
+    "name": "w1am"
+  },
+  "keywords": [
+    "agents"
+  ],
+  "hooks": "./hooks/claude.json"
+}

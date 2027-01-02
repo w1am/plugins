@@ -1,0 +1,219 @@
+{
+  "name": "w1am-plugins",
+  "interface": {
+    "displayName": "w1am-plugins"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": {
+        "source": "local",
+        "path": "./dev"
+      },
+      "description": "Skills for planning, building and reviewing writing, plus notifications, sudo dialog, status line and output style.",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "aspire",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/microsoft/aspire-skills.git",
+        "sha": "e529b608336cd41c1b1262aa76d00d9e4ef1bff8"
+      },
+      "description": "Aspire setup, AppHost wiring, lifecycle, deployment and monitoring.",
+      "homepage": "https://github.com/microsoft/aspire-skills",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "carbon-builder",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/carbon-design-system/carbon-mcp.git",
+        "path": "public/skills/carbon-builder",
+        "sha": "c8af75506de40846f0b0c3e42e068345776a43b7"
+      },
+      "description": "Carbon Design System components, charts, icons and tokens.",
+      "homepage": "https://github.com/carbon-design-system/carbon-mcp",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "dotnet-inspect",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/richlander/dotnet-inspect.git",
+        "path": "skills/dotnet-inspect",
+        "sha": "44c2ec7a3873523f8a53e7195863e1ac40df65f3"
+      },
+      "description": "Evidence about .NET packages, libraries, APIs and version changes.",
+      "homepage": "https://github.com/richlander/dotnet-inspect",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "dotnet-upgrade",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/dotnet/skills.git",
+        "path": "plugins/dotnet-upgrade",
+        "sha": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412"
+      },
+      "description": ".NET version upgrades, nullable references and Native AOT compatibility.",
+      "homepage": "https://github.com/dotnet/skills",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "egm",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/google/elephant-goldfish-model.git",
+        "sha": "74cb79cc3eaf0a0061aaeede6444529af1acfde0"
+      },
+      "description": "Elephant-Goldfish Model for drafting documents and reviewing them with fresh eyes.",
+      "homepage": "https://github.com/google/elephant-goldfish-model",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "microsoft-docs",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/microsoft/skills.git",
+        "path": ".github/skills/microsoft-docs",
+        "sha": "a50fc3f32c922763fef923d8ce4623fd5badbf73"
+      },
+      "description": "Answers about Microsoft technologies from the official documentation.",
+      "homepage": "https://github.com/microsoft/skills",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "microsoft-writing-style-guide",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/microsoft/finops-toolkit.git",
+        "path": ".claude/skills/microsoft-writing-style-guide",
+        "sha": "2d606dec7d98a7e2f2321f5a95cfed61c9e35085"
+      },
+      "description": "Microsoft Writing Style Guide rules and term list.",
+      "homepage": "https://github.com/microsoft/finops-toolkit",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "opentelemetry-net-instrumentation",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Aaronontheweb/dotnet-skills.git",
+        "path": "skills/opentelementry-dotnet-instrumentation",
+        "sha": "73ec630730908b1a1af00bf9475a05fd344649e3"
+      },
+      "description": "OpenTelemetry tracing, metrics and logs in .NET.",
+      "homepage": "https://github.com/Aaronontheweb/dotnet-skills",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "playwright-cli",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/microsoft/playwright-cli.git",
+        "path": "skills/playwright-cli",
+        "sha": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5"
+      },
+      "description": "Browser automation and Playwright tests from the command line.",
+      "homepage": "https://github.com/microsoft/playwright-cli",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "react-best-practices",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/react-best-practices",
+        "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+      },
+      "description": "React and Next.js performance guidelines from Vercel.",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "tunit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thomhurst/TUnit.git",
+        "path": "skills/tunit",
+        "sha": "ec3ebdb7397c483887afa1ad4d3ae5805d738211"
+      },
+      "description": "Tests with TUnit, TUnit.Assertions and TUnit.Mocks.",
+      "homepage": "https://github.com/thomhurst/TUnit",
+      "skills": [
+        "./."
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

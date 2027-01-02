@@ -1,0 +1,17 @@
+{
+  "name": "dev",
+  "description": "Skills for planning, building and reviewing writing, plus notifications, sudo dialog, status line and output style.",
+  "author": {
+    "name": "w1am"
+  },
+  "keywords": [
+    "agents"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dev",
+    "shortDescription": "Skills for planning, building and reviewing writing, plus notifications, sudo dialog, status line and output style.",
+    "developerName": "w1am",
+    "category": "Developer Tools"
+  }
+}
