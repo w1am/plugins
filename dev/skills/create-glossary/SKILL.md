@@ -8,8 +8,7 @@ An epic brings in ideas that have no name yet. Its `GLOSSARY.md` gives each one 
 tickets, and the code all mean the same thing by it.
 
 The glossary sits beside the epic's `INTENT.md`, in `{epics}/{epic}`. Run `tickets path` from the repo to get `{epics}`,
-which is outside the repository, and quote it in shell commands. If `tickets` isn't found, run it by its full path. It's
-`../../bin/tickets` from this skill's folder.
+which is outside the repository, and quote it in shell commands.
 
 ## Steps
 

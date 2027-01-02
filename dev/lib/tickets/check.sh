@@ -6,8 +6,8 @@ check() {
     find . -mindepth 1 -maxdepth 1 -type d ! -name 'EP-[0-9][0-9][0-9][0-9]-*' \
       -printf '%P: epic folders must be named EP-NNNN-title-slug\n'
     find . -mindepth 1 -maxdepth 1 -type d ! -exec test -e '{}/INTENT.md' ';' -printf '%P: has no INTENT.md\n'
-    find . -mindepth 2 -type f ! -name INTENT.md ! -name GLOSSARY.md ! -name 'TK-[0-9][0-9][0-9][0-9]-*.md' \
-      -printf '%P: must be INTENT.md, GLOSSARY.md, or a ticket named TK-NNNN-title-slug.md\n'
+    find . -mindepth 2 -type f ! -name INTENT.md ! -name GLOSSARY.md ! -name CHANGES.md ! -name 'TK-[0-9][0-9][0-9][0-9]-*.md' \
+      -printf '%P: must be INTENT.md, GLOSSARY.md, CHANGES.md, or a ticket named TK-NNNN-title-slug.md\n'
     find . -mindepth 2 \( -name INTENT.md -o -name 'TK-[0-9][0-9][0-9][0-9]-*.md' \) -printf '%P\0' | xargs -0 -r awk '
       function problem(file, text) { print file ": " text }
 

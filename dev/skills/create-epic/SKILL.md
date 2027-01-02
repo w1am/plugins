@@ -17,8 +17,6 @@ an answer.
 Epics live outside the repository, in one folder per repository. Run `tickets path` from the repo to get that folder,
 which is `{epics}` here. Quote it in shell commands, and never create epics or tickets inside the repository.
 
-If `tickets` isn't found, run it by its full path. It's `../../bin/tickets` from this skill's folder.
-
 ## Steps
 
 1. Look in `{epics}` for an epic that already covers the idea. If it has open
